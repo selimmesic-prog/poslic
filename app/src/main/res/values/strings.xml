@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_motto">Pronađi Radi Zaradi</string>
+
+    <!-- Common -->
+    <string name="loading">Učitavanje…</string>
+    <string name="error_generic">Došlo je do greške. Pokušajte ponovo.</string>
+    <string name="retry">Pokušaj ponovo</string>
+    <string name="more_options">Više opcija</string>
+    <string name="cancel">Otkaži</string>
+    <string name="save">Sačuvaj</string>
+    <string name="delete">Obriši</string>
+    <string name="confirm">Potvrdi</string>
+    <string name="yes">Da</string>
+    <string name="no">Ne</string>
+    <string name="ok">U redu</string>
+    <string name="close">Zatvori</string>
+    <string name="back">Nazad</string>
+    <string name="next">Dalje</string>
+    <string name="done">Gotovo</string>
+    <string name="search">Pretraži</string>
+    <string name="filter">Filter</string>
+    <string name="clear">Očisti</string>
+    <string name="apply">Primijeni</string>
+
+    <!-- Auth -->
+    <string name="login">Prijava</string>
+    <string name="register">Registracija</string>
+    <string name="logout">Odjava</string>
+    <string name="logout_confirmation_message">Da li ste sigurni da se želite odjaviti?</string>
+    <string name="email">Email</string>
+    <string name="password">Lozinka</string>
+    <string name="confirm_password">Potvrdi lozinku</string>
+    <string name="first_name">Ime</string>
+    <string name="last_name">Prezime</string>
+    <string name="phone">Telefon</string>
+    <string name="forgot_password">Zaboravljena lozinka?</string>
+    <string name="forgot_password_description">Unesite vašu email adresu i poslat ćemo vam link za resetovanje lozinke.</string>
+    <string name="send_reset_email">Pošalji link za reset</string>
+    <string name="reset_email_sent_title">Email poslat!</string>
+    <string name="reset_email_sent_description">Poslali smo link za resetovanje lozinke na %1$s. Provjerite vaš inbox.</string>
+    <string name="back_to_login">Natrag na prijavu</string>
+    <string name="change_password">Promijeni lozinku</string>
+    <string name="current_password">Trenutna lozinka</string>
+    <string name="new_password">Nova lozinka</string>
+    <string name="confirm_new_password">Potvrdi novu lozinku</string>
+    <string name="password_changed">Lozinka uspješno promijenjena!</string>
+    <string name="error_current_password_required">Unesite trenutnu lozinku</string>
+    <string name="error_new_password_required">Unesite novu lozinku</string>
+    <string name="error_password_change_failed">Promjena lozinke nije uspjela</string>
+    <string name="error_reauthentication_required">Molimo prijavite se ponovo</string>
+    <string name="no_account">Nemate račun?</string>
+    <string name="have_account">Već imate račun?</string>
+    <string name="create_account">Kreirajte novi račun</string>
+    <string name="login_button">Prijavi se</string>
+    <string name="register_button">Registruj se</string>
+
+    <!-- Email Verification -->
+    <string name="verify_your_email">Potvrdite vašu email adresu</string>
+    <string name="verification_email_sent_description">Poslali smo vam link za verifikaciju na vašu email adresu. Kliknite na link u emailu da biste aktivirali svoj račun.</string>
+    <string name="checking_verification_status">Provjeravamo status verifikacije…</string>
+    <string name="resend_verification_email">Pošalji ponovo</string>
+    <string name="resend_email_cooldown">Pošalji ponovo (%1$d s)</string>
+    <string name="verification_email_resent">Email za verifikaciju je ponovo poslan!</string>
+    <string name="continue_to_login">Nastavi na prijavu</string>
+
+    <!-- Validation Errors -->
+    <string name="error_email_required">Email je obavezan</string>
+    <string name="error_email_invalid">Unesite ispravan email</string>
+    <string name="error_password_required">Lozinka je obavezna</string>
+    <string name="error_password_short">Lozinka mora imati najmanje 6 karaktera</string>
+    <string name="error_passwords_mismatch">Lozinke se ne podudaraju</string>
+    <string name="error_confirm_password_required">Potvrdite lozinku</string>
+    <string name="error_first_name_required">Ime je obavezno</string>
+    <string name="error_first_name_short">Ime mora imati najmanje 2 karaktera</string>
+    <string name="error_last_name_required">Prezime je obavezno</string>
+    <string name="error_last_name_short">Prezime mora imati najmanje 2 karaktera</string>
+    <string name="error_phone_required">Telefon je obavezan</string>
+    <string name="error_phone_invalid">Unesite ispravan broj telefona (+387…)</string>
+
+    <!-- Auth Errors -->
+    <string name="error_wrong_password">Pogrešna lozinka</string>
+    <string name="error_user_not_found">Korisnik sa ovim emailom ne postoji</string>
+    <string name="error_network">Greška u mreži. Provjerite internet konekciju.</string>
+    <string name="error_login_failed">Prijava nije uspjela. Pokušajte ponovo.</string>
+    <string name="error_email_already_in_use">Email adresa je već registrovana</string>
+    <string name="error_email_badly_formatted">Neispravan format email adrese</string>
+    <string name="error_weak_password">Lozinka je preslaba</string>
+    <string name="error_registration_failed">Registracija nije uspjela. Pokušajte ponovo.</string>
+    <string name="success_registration">Registracija uspješna!</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Početna</string>
+    <string name="nav_jobs">Poslovi</string>
+    <string name="nav_create">Objavi</string>
+    <string name="nav_messages">Poruke</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Zdravo, %1$s!</string>
+    <string name="home_subtitle">Pronađite posao koji vam odgovara</string>
+    <string name="no_jobs_available">Trenutno nema dostupnih poslova</string>
+    <string name="reset_skipped">Vrati preskočene oglase</string>
+    <string name="filters">Filteri</string>
+    <string name="category">Kategorija</string>
+    <string name="location">Lokacija</string>
+    <string name="show_results">Prikaži rezultate</string>
+    <string name="clear_filters">Očisti filtere</string>
+    <string name="filter_subcategory">Odaberite vrstu posla</string>
+    <string name="filter_all_subcategories">Sve</string>
+    <string name="filter_all_cantons">Svi kantoni</string>
+    <string name="filter_all_regions">Sve regije</string>
+    <string name="filter_all_municipalities">Sve općine</string>
+    <string name="swipe_hint">Swipe desno za prijavu, lijevo za preskakanje</string>
+    <string name="swipe_left_label">Preskoči</string>
+    <string name="swipe_right_label">Prihvati</string>
+    <string name="jobs_available_count">%1$d poslova dostupno</string>
+    <string name="one_job_available">1 posao dostupan</string>
+    <string name="applied_to_job">Uspješno ste se prijavili na posao!</string>
+    <string name="applied_with_counteroffer">Uspješno ste se prijavili sa svojom ponudom!</string>
+    <string name="error_load_jobs">Učitavanje poslova nije uspjelo</string>
+    <string name="error_apply_job">Prijava na posao nije uspjela</string>
+    <string name="error_unknown">Nepoznata greška</string>
+    <string name="km_currency">%1$d KM</string>
+
+    <!-- Counteroffer -->
+    <string name="counteroffer_title">Ponudi svoju cijenu</string>
+    <string name="counteroffer_description">Originalna cijena je %1$d KM. Unesite vašu ponudu:</string>
+    <string name="your_price_label">Vaša cijena</string>
+    <string name="apply_with_counteroffer">Apliciraj s ponudom</string>
+    <string name="counteroffer_badge">Ponuda:</string>
+    <string name="long_press_hint">Dugi pritisak za svoju ponudu</string>
+
+    <!-- Jobs -->
+    <string name="my_applications">Moje prijave</string>
+    <string name="my_listings">Moji oglasi</string>
+    <string name="search_jobs">Pretraži poslove</string>
+    <string name="all">Sve</string>
+    <string name="pending">Na čekanju</string>
+    <string name="in_progress">U toku</string>
+    <string name="finished">Završeno</string>
+    <string name="open">Otvoren</string>
+    <string name="assigned">Dodijeljen</string>
+    <string name="accepted">Prihvaćeno</string>
+    <string name="rejected">Odbijeno</string>
+    <string name="apply_for_job">Apliciraj za posao</string>
+    <string name="view_employer_profile">Pogledaj profil poslodavca</string>
+    <string name="employer">Poslodavac</string>
+    <string name="assigned_worker">Angažovani radnik</string>
+    <string name="view_worker_profile">Pogledaj profil radnika</string>
+
+    <!-- Create Job -->
+    <string name="create_job">Kreiraj oglas</string>
+    <string name="post_ad">Objavi oglas</string>
+    <string name="what_needs_to_be_done">Šta treba uraditi?</string>
+    <string name="job_title">Naslov</string>
+    <string name="job_title_placeholder">npr. Čišćenje stana, Selidba…</string>
+    <string name="job_description">Opis</string>
+    <string name="job_description_placeholder">Opišite detaljno šta treba uraditi…</string>
+    <string name="job_category">Kategorija</string>
+    <string name="job_price">Cijena (KM)</string>
+    <string name="job_location">Lokacija</string>
+    <string name="job_requirements">Zahtjevi (opciono)</string>
+    <string name="job_timing">Vrijeme</string>
+    <string name="timing_one_day">Jedan dan</string>
+    <string name="timing_period">Period</string>
+    <string name="timing_flexible">Fleksibilno</string>
+    <string name="select_date">Odaberi datum</string>
+    <string name="select_start_date">Početni datum</string>
+    <string name="select_end_date">Krajnji datum</string>
+    <string name="date_format">dd.MM.yyyy</string>
+    <string name="date_range_format">%1$s - %2$s</string>
+    <string name="job_date_label">Datum posla</string>
+    <string name="job_period_label">Period trajanja</string>
+
+    <!-- Edit Job -->
+    <string name="edit_job_title">Uredi oglas</string>
+    <string name="save_changes">Sačuvaj promjene</string>
+    <string name="job_updated">Oglas uspješno ažuriran</string>
+    <string name="error_update_job">Ažuriranje oglasa nije uspjelo</string>
+    <string name="error_load_job">Učitavanje oglasa nije uspjelo</string>
+
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="edit_profile">Uredi profil</string>
+    <string name="jobs_created">Kreirani poslovi</string>
+    <string name="jobs_completed">Završeni poslovi</string>
+    <string name="as_worker">Kao radnik</string>
+    <string name="as_employer">Kao poslodavac</string>
+    <string name="reviews">Recenzije</string>
+    <string name="no_reviews">Nema recenzija</string>
+    <string name="bio">Biografija</string>
+    <string name="address">Adresa</string>
+
+    <!-- Messages -->
+    <string name="messages">Poruke</string>
+    <string name="active_chats">Aktivni</string>
+    <string name="archived_chats">Arhivirani</string>
+    <string name="no_messages">Nemate poruka</string>
+    <string name="type_message">Unesite poruku…</string>
+    <string name="send">Pošalji</string>
+    <string name="send_offer">Pošalji ponudu</string>
+    <string name="offer_received">Primljena ponuda: %1$s KM</string>
+    <string name="accept">Prihvati</string>
+    <string name="decline">Odbij</string>
+
+    <!-- Hiring -->
+    <string name="mark_as_finished">Označi kao završeno</string>
+    <string name="job_finished_by_other">Posao je popunjen od strane drugog kandidata</string>
+
+    <!-- Job Progress Timeline -->
+    <string name="job_progress">Napredak posla</string>
+    <string name="progress_job_created">Posao kreiran</string>
+    <string name="progress_worker_found">Radnik pronađen</string>
+    <string name="progress_job_completed">Posao završen</string>
+    <string name="progress_employer_paid">Poslodavac dao novac</string>
+    <string name="progress_worker_received">Radnik primio novac</string>
+
+    <!-- Reviews -->
+    <string name="leave_review">Ostavite recenziju</string>
+    <string name="rating">Ocjena</string>
+    <string name="comment">Komentar</string>
+    <string name="based_on_reviews">Na osnovu %1$d recenzija</string>
+    <string name="based_on_one_review">Na osnovu 1 recenzije</string>
+    <string name="see_all_reviews">Pogledaj sve recenzije</string>
+    <string name="all_reviews">Sve recenzije</string>
+    <string name="submit_review">Pošalji recenziju</string>
+    <string name="waiting_for_review">Čeka se recenzija druge strane</string>
+    <string name="rate_user">Kako biste ocijenili %1$s?</string>
+    <string name="comment_optional">Komentar (opciono)</string>
+    <string name="comment_placeholder">Podijelite svoje iskustvo…</string>
+    <string name="star_rating">%1$d zvjezdica</string>
+    <string name="later">Kasnije</string>
+    <string name="review_submitted">Recenzija uspješno poslana!</string>
+    <string name="error_submit_review">Slanje recenzije nije uspjelo</string>
+    <string name="already_reviewed">Već ste ostavili recenziju za ovaj posao</string>
+
+    <!-- Notifications -->
+    <string name="notifications">Obavještenja</string>
+    <string name="delete_all">Obriši sve</string>
+    <string name="mark_all_read">Označi kao pročitano</string>
+    <string name="no_notifications">Nemate obavještenja</string>
+    <string name="error_load_notifications">Učitavanje obavještenja nije uspjelo</string>
+    <string name="error_delete_notification">Brisanje obavještenja nije uspjelo</string>
+    <string name="error_delete_notifications">Brisanje obavještenja nije uspjelo</string>
+    <string name="error_mark_notifications_read">Označavanje obavještenja nije uspjelo</string>
+    <string name="delete_all_notifications_title">Obrisati sve obavještenja?</string>
+    <string name="delete_all_notifications_message">Ova radnja se ne može poništiti.</string>
+    <string name="mark_all_read_title">Označiti sve kao pročitano?</string>
+    <string name="mark_all_read_message">Sva obavještenja će biti označena kao pročitana.</string>
+    <string name="all_notifications_deleted">Sva obavještenja su obrisana</string>
+    <string name="all_notifications_marked_read">Sva obavještenja su označena kao pročitana</string>
+    <string name="just_now">Upravo sada</string>
+    <string name="minutes_ago">Prije %d min</string>
+    <string name="hours_ago">Prije %d h</string>
+    <string name="days_ago">Prije %d dana</string>
+
+    <!-- Categories (11 main categories) -->
+    <string name="category_cleaning">Čišćenje</string>
+    <string name="category_construction">Građevina i Renoviranje</string>
+    <string name="category_repairs">Kućne Popravke</string>
+    <string name="category_moving">Selidbe i Transport</string>
+    <string name="category_delivery">Dostava</string>
+    <string name="category_gardening">Vrt i Dvorište</string>
+    <string name="category_it_tech">IT i Tehnika</string>
+    <string name="category_tutoring">Privatni Časovi</string>
+    <string name="category_care">Njega i Pomoć</string>
+    <string name="category_events">Eventi</string>
+    <string name="category_other">Ostalo</string>
+
+    <!-- Subcategories - Cleaning -->
+    <string name="subcategory_home_cleaning">Čišćenje stana/kuće</string>
+    <string name="subcategory_office_cleaning">Čišćenje poslovnih prostora</string>
+    <string name="subcategory_window_cleaning">Pranje prozora</string>
+    <string name="subcategory_deep_cleaning">Dubinsko čišćenje</string>
+    <string name="subcategory_post_construction_cleaning">Čišćenje nakon gradnje</string>
+    <string name="subcategory_carpet_upholstery_cleaning">Čišćenje tepiha i namještaja</string>
+
+    <!-- Subcategories - Construction -->
+    <string name="subcategory_painting">Molerski radovi</string>
+    <string name="subcategory_tiling">Keramičarski radovi</string>
+    <string name="subcategory_masonry">Zidarski radovi</string>
+    <string name="subcategory_facade_work">Fasadni radovi</string>
+    <string name="subcategory_drywall">Gipsarski radovi</string>
+    <string name="subcategory_flooring">Podovi i laminat</string>
+
+    <!-- Subcategories - Repairs -->
+    <string name="subcategory_plumbing">Vodoinstalacije</string>
+    <string name="subcategory_electrical">Elektrika</string>
+    <string name="subcategory_carpentry">Stolarija</string>
+    <string name="subcategory_locksmith">Bravarske usluge</string>
+    <string name="subcategory_appliance_repair">Popravka aparata</string>
+    <string name="subcategory_ac_heating_service">Klima i grijanje</string>
+
+    <!-- Subcategories - Moving -->
+    <string name="subcategory_local_moving">Lokalna selidba</string>
+    <string name="subcategory_furniture_assembly">Montaža namještaja</string>
+    <string name="subcategory_packing">Pakovanje</string>
+    <string name="subcategory_cargo_transport">Transport robe</string>
+    <string name="subcategory_junk_removal">Odvoz starog namještaja</string>
+    <string name="subcategory_passenger_transport">Prijevoz putnika</string>
+
+    <!-- Subcategories - Delivery -->
+    <string name="subcategory_package_delivery">Dostava paketa</string>
+    <string name="subcategory_grocery_shopping">Kupovina namirnica</string>
+    <string name="subcategory_food_delivery">Dostava hrane</string>
+    <string name="subcategory_express_delivery">Hitna dostava</string>
+    <string name="subcategory_errands">Obavljanje poslova</string>
+
+    <!-- Subcategories - Gardening -->
+    <string name="subcategory_lawn_care">Košenje trave</string>
+    <string name="subcategory_tree_trimming">Obrezivanje drveća</string>
+    <string name="subcategory_planting">Sadnja i uređenje vrta</string>
+    <string name="subcategory_yard_cleanup">Čišćenje dvorišta</string>
+    <string name="subcategory_snow_removal">Čišćenje snijega</string>
+    <string name="subcategory_fence_installation">Postavljanje ograde</string>
+
+    <!-- Subcategories - IT & Tech -->
+    <string name="subcategory_computer_repair">Popravka računara</string>
+    <string name="subcategory_software_installation">Instalacija softvera</string>
+    <string name="subcategory_network_setup">Postavljanje mreže/WiFi</string>
+    <string name="subcategory_website_creation">Izrada web stranica</string>
+    <string name="subcategory_phone_tablet_help">Pomoć s mobitelom/tabletom</string>
+    <string name="subcategory_tv_audio_setup">Instalacija TV/audio opreme</string>
+
+    <!-- Subcategories - Tutoring -->
+    <string name="subcategory_math_tutoring">Instrukcije iz matematike</string>
+    <string name="subcategory_language_tutoring">Instrukcije iz jezika</string>
+    <string name="subcategory_music_art_lessons">Muzika i umjetnost</string>
+    <string name="subcategory_homework_help">Pomoć s domaćom zadaćom</string>
+    <string name="subcategory_sports_training">Sportski treninzi</string>
+    <string name="subcategory_exam_preparation">Priprema za ispite</string>
+
+    <!-- Subcategories - Care -->
+    <string name="subcategory_babysitting">Čuvanje djece</string>
+    <string name="subcategory_elderly_care">Pomoć starijim osobama</string>
+    <string name="subcategory_pet_care">Briga o ljubimcima</string>
+    <string name="subcategory_dog_walking">Šetanje pasa</string>
+    <string name="subcategory_home_nursing">Kućna njega</string>
+    <string name="subcategory_companionship">Društvo i pratnja</string>
+
+    <!-- Subcategories - Events -->
+    <string name="subcategory_event_help">Pomoć na događajima</string>
+    <string name="subcategory_serving">Posluživanje</string>
+    <string name="subcategory_catering">Priprema hrane/catering</string>
+    <string name="subcategory_decoration">Dekoracija prostora</string>
+    <string name="subcategory_photography_video">Fotografija i snimanje</string>
+    <string name="subcategory_dj_music">DJ i muzika</string>
+
+    <!-- Subcategories - Other -->
+    <string name="subcategory_general_help">Opća pomoć</string>
+    <string name="subcategory_seasonal_work">Sezonski poslovi</string>
+    <string name="subcategory_physical_labor">Fizički rad</string>
+    <string name="subcategory_agricultural_work">Poljoprivredni radovi</string>
+
+    <!-- BiH Entities -->
+    <string name="entity_federation">Federacija BiH</string>
+    <string name="entity_rs">Republika Srpska</string>
+    <string name="entity_brcko">Brčko Distrikt</string>
+
+    <!-- Federation Cantons -->
+    <string name="canton_sarajevo">Kanton Sarajevo</string>
+    <string name="canton_tuzla">Tuzlanski kanton</string>
+    <string name="canton_zenica_doboj">Zeničko-dobojski kanton</string>
+    <string name="canton_herzegovina_neretva">Hercegovačko-neretvanski kanton</string>
+    <string name="canton_central_bosnia">Srednjobosanski kanton</string>
+    <string name="canton_una_sana">Unsko-sanski kanton</string>
+    <string name="canton_bosnian_podrinje">Bosansko-podrinjski kanton</string>
+    <string name="canton_posavina">Posavski kanton</string>
+    <string name="canton_west_herzegovina">Zapadnohercegovački kanton</string>
+    <string name="canton_10">Kanton 10</string>
+
+    <!-- RS Regions -->
+    <string name="region_banja_luka">Banjalučka regija</string>
+    <string name="region_bijeljina">Bijeljinska regija</string>
+    <string name="region_doboj">Dobojska regija</string>
+    <string name="region_east_sarajevo">Istočnosarajevska regija</string>
+    <string name="region_prijedor">Prijedorska regija</string>
+    <string name="region_trebinje">Trebinjska regija</string>
+
+    <!-- Location Selection -->
+    <string name="select_entity">Odaberi entitet</string>
+    <string name="select_canton">Odaberi kanton</string>
+    <string name="select_region">Odaberi regiju</string>
+    <string name="select_municipality">Odaberi općinu</string>
+    <string name="municipality">Općina</string>
+
+    <!-- Profile Errors -->
+    <string name="error_profile_load_failed">Učitavanje profila nije uspjelo</string>
+    <string name="error_profile_update_failed">Ažuriranje profila nije uspjelo</string>
+    <string name="error_photo_upload_failed">Učitavanje fotografije nije uspjelo</string>
+    <string name="error_not_authenticated">Niste prijavljeni</string>
+    <string name="error_reviews_load_failed">Učitavanje recenzija nije uspjelo</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_settings">Postavke profila</string>
+    <string name="phone_hidden">Telefon skriven</string>
+    <string name="email_hidden">Email skriven</string>
+    <string name="no_bio">Nema biografije</string>
+    <string name="no_address">Adresa nije postavljena</string>
+    <string name="average_rating">Prosječna ocjena</string>
+    <string name="phone_placeholder">+387 6X XXX XXX</string>
+
+    <!-- Edit Profile Validation -->
+    <string name="error_bio_too_long">Biografija može imati najviše 500 karaktera</string>
+    <string name="error_address_required">Adresa je obavezna</string>
+    <string name="profile_updated">Profil uspješno ažuriran</string>
+    <string name="photo_updated">Fotografija uspješno ažurirana</string>
+    <string name="select_photo">Odaberi fotografiju</string>
+    <string name="take_photo">Uslikaj</string>
+    <string name="choose_from_gallery">Odaberi iz galerije</string>
+
+    <!-- Create Job Errors -->
+    <string name="error_title_required">Naslov je obavezan</string>
+    <string name="error_title_too_short">Naslov mora imati najmanje 5 karaktera</string>
+    <string name="error_description_required">Opis je obavezan</string>
+    <string name="error_description_too_short">Opis mora imati najmanje 20 karaktera</string>
+    <string name="error_category_required">Kategorija je obavezna</string>
+    <string name="error_price_required">Cijena je obavezna</string>
+    <string name="error_price_invalid">Cijena mora biti veća od 0</string>
+    <string name="error_location_required">Lokacija je obavezna</string>
+    <string name="error_date_required">Datum je obavezan</string>
+    <string name="error_start_date_required">Početni datum je obavezan</string>
+    <string name="error_end_date_required">Krajnji datum je obavezan</string>
+    <string name="error_end_date_before_start">Krajnji datum mora biti nakon početnog</string>
+    <string name="error_job_creation_failed">Kreiranje oglasa nije uspjelo</string>
+    <string name="job_created_success">Oglas uspješno kreiran!</string>
+    <string name="select_category">Odaberi kategoriju</string>
+    <string name="select_subcategory">Odaberi podkategoriju</string>
+    <string name="price_hint">npr. 50</string>
+
+    <!-- My Jobs -->
+    <string name="my_jobs">Moji poslovi</string>
+    <string name="load_more">Učitaj više</string>
+    <string name="error_load_applications">Učitavanje prijava nije uspjelo</string>
+    <string name="error_load_listings">Učitavanje oglasa nije uspjelo</string>
+    <string name="no_applications">Nemate prijava</string>
+    <string name="no_listings">Nemate oglasa</string>
+    <string name="no_applications_hint">Pregledajte dostupne poslove i prijavite se</string>
+    <string name="no_listings_hint">Kreirajte prvi oglas</string>
+    <!-- Empty state messages for application filters -->
+    <string name="no_pending_applications">Nemate prijava na čekanju</string>
+    <string name="no_pending_applications_hint">Sve vaše prijave su već obrađene</string>
+    <string name="no_accepted_applications">Nemate prihvaćenih prijava</string>
+    <string name="no_accepted_applications_hint">Još nijedna prijava nije prihvaćena</string>
+    <string name="no_completed_applications">Nemate završenih poslova</string>
+    <string name="no_completed_applications_hint">Još niste završili nijedan posao</string>
+    <!-- Empty state messages for listing filters -->
+    <string name="no_open_listings">Nemate otvorenih oglasa</string>
+    <string name="no_open_listings_hint">Svi vaši oglasi su već dodijeljeni ili završeni</string>
+    <string name="no_in_progress_listings">Nemate oglasa u toku</string>
+    <string name="no_in_progress_listings_hint">Nijedan posao trenutno nije u toku</string>
+    <string name="no_completed_listings">Nemate završenih oglasa</string>
+    <string name="no_completed_listings_hint">Još niste završili nijedan oglas</string>
+    <string name="edit_job">Uredi oglas</string>
+    <string name="delete_job">Obriši oglas</string>
+    <string name="delete_job_title">Obriši oglas?</string>
+    <string name="delete_job_message">Da li ste sigurni? Ova radnja se ne može poništiti.</string>
+    <string name="job_deleted">Oglas uspješno obrisan</string>
+    <string name="error_delete_job">Brisanje oglasa nije uspjelo</string>
+    <string name="cannot_edit_job">Ne možete urediti oglas jer je posao već počeo</string>
+    <string name="cannot_delete_job">Ne možete obrisati oglas jer je posao već počeo</string>
+    <string name="application_pending">Na čekanju</string>
+    <string name="application_accepted">Prihvaćeno</string>
+    <string name="application_rejected">Odbijeno</string>
+    <string name="application_withdrawn">Povučeno</string>
+    <string name="applied_on">Prijavljeno</string>
+    <string name="applicants_count">%1$d prijava</string>
+
+    <!-- Job Details -->
+    <string name="job_details">Detalji posla</string>
+    <string name="job_info">Pogledaj detalje posla</string>
+    <string name="error_loading_job">Učitavanje posla nije uspjelo</string>
+    <string name="error_applying_to_job">Prijava na posao nije uspjela</string>
+    <string name="error_accept_applicant">Prihvatanje prijave nije uspjelo</string>
+    <string name="applicant_accepted">Prijava uspješno prihvaćena!</string>
+    <string name="application_sent">Prijava uspješno poslana!</string>
+    <string name="already_applied">Već ste se prijavili</string>
+    <string name="your_job">Vaš oglas</string>
+    <string name="job_status">Status</string>
+    <string name="status_open">Otvoren</string>
+    <string name="status_in_progress">U toku</string>
+    <string name="status_completed">Završen</string>
+    <string name="status_cancelled">Otkazan</string>
+    <string name="posted_by">Objavio</string>
+    <string name="requirements_label">Zahtjevi</string>
+    <string name="date_label">Datum</string>
+    <string name="no_rating">Bez ocjene</string>
+
+    <!-- Messaging Errors -->
+    <string name="error_load_conversations">Učitavanje razgovora nije uspjelo</string>
+    <string name="error_load_messages">Učitavanje poruka nije uspjelo</string>
+    <string name="error_send_message">Slanje poruke nije uspjelo</string>
+    <string name="error_send_offer">Slanje ponude nije uspjelo</string>
+    <string name="error_accept_offer">Prihvatanje ponude nije uspjelo</string>
+    <string name="error_decline_offer">Odbijanje ponude nije uspjelo</string>
+    <string name="error_finish_job">Završavanje posla nije uspjelo</string>
+
+    <!-- Chat Screen -->
+    <string name="open_chat">Otvori razgovor</string>
+    <string name="offer_amount">Ponuda: %1$s KM</string>
+    <string name="offer_pending">Na čekanju</string>
+    <string name="offer_accepted">Prihvaćeno</string>
+    <string name="offer_declined">Odbijeno</string>
+    <string name="enter_offer_amount">Unesite iznos ponude</string>
+    <string name="about_job">O poslu: %1$s</string>
+    <string name="today">Danas</string>
+    <string name="yesterday">Jučer</string>
+    <string name="finish_job_title">Završi posao</string>
+    <string name="finish_job_message">Da li ste sigurni da želite označiti ovaj posao kao završen? Ova akcija se ne može poništiti.</string>
+    <string name="job_completed">Posao uspješno završen!</string>
+    <string name="call">Pozovi</string>
+    <string name="call_worker">Pozovi radnika</string>
+    <string name="call_employer">Pozovi poslodavca</string>
+
+    <!-- My Interests -->
+    <string name="my_interests">Moji interesi</string>
+    <string name="my_interests_subtitle">Odaberite kategorije poslova koje vas zanimaju</string>
+    <string name="no_interests_selected">Niste odabrali nijednu kategoriju</string>
+    <string name="interests_saved">Interesi uspješno sačuvani!</string>
+    <string name="clear_all">Poništi sve</string>
+    <string name="error_save_interests">Spremanje interesa nije uspjelo</string>
+    <string name="error_load_interests">Učitavanje interesa nije uspjelo</string>
+</resources>
